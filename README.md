@@ -1,8 +1,6 @@
 # MiniScript
 
-This project contains the source code of both C# and C++ implementations of the [MiniScript scripting language](http://miniscript.org), version 1.x.
-
-For MiniScript 2.0 (a from-the-ground-up rewrite), see [here](https://github.com/JoeStrout/miniscript2/).
+This project contains the source code of both C# and C++ implementations of the [MiniScript scripting language](http://miniscript.org), version 1.x.  **This repo is retired as of October 2026,** replaced by [MiniScript 2](https://github.com/JoeStrout/miniscript2/).
 
 
 ## Sponsor Me!
